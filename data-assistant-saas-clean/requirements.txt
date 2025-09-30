@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+stripe
+streamlit
+requests
+langchain
+openai
+faiss-cpu
+pandas
+matplotlib
+PyPDF2
